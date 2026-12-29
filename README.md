@@ -40,28 +40,28 @@ and maintaining [**AdaptiveDPI**](https://github.com/RomaFka28/AdaptiveDPI) (Win
   </thead>
   <tbody>
     <tr>
-      <td nowrap><a href="https://github.com/RomaFka28/AdaptiveMind"><b>AdaptiveMind</b></a></td>
-      <td align="center" nowrap><code>Rust · SQLite · MCP</code></td>
+      <td><a href="https://github.com/RomaFka28/AdaptiveMind"><b>AdaptiveMind</b></a></td>
+      <td align="center"><code>Rust&nbsp;·&nbsp;SQLite&nbsp;·&nbsp;MCP</code></td>
       <td>Local continual learning &amp; symbolic world model infrastructure for AI coding agents</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/RomaFka28/AdaptiveDPI"><b>AdaptiveDPI</b></a></td>
-      <td align="center" nowrap><code>Rust · Win · macOS</code></td>
+      <td><a href="https://github.com/RomaFka28/AdaptiveDPI"><b>AdaptiveDPI</b></a></td>
+      <td align="center"><code>Rust&nbsp;·&nbsp;Win&nbsp;·&nbsp;macOS</code></td>
       <td>DPI bypass with one-click installer, calibration/diagnostics &amp; signed auto-update</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/RomaFka28/rukey"><b>rukey</b></a></td>
-      <td align="center" nowrap><code>Swift · macOS</code></td>
+      <td><a href="https://github.com/RomaFka28/rukey"><b>rukey</b></a></td>
+      <td align="center"><code>Swift&nbsp;·&nbsp;macOS</code></td>
       <td>Fast, privacy-first keyboard layout switcher for macOS</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/RomaFka28/dota-mod-set"><b>dota-mod-set</b></a></td>
-      <td align="center" nowrap><code>JavaScript · Win</code></td>
+      <td><a href="https://github.com/RomaFka28/dota-mod-set"><b>dota-mod-set</b></a></td>
+      <td align="center"><code>JavaScript&nbsp;·&nbsp;Win</code></td>
       <td>Safe local Dota 2 cosmetic mod set manager</td>
     </tr>
     <tr>
-      <td nowrap><a href="https://github.com/RomaFka28/travel_telegram_bot_ai"><b>travel_telegram_bot_ai</b></a></td>
-      <td align="center" nowrap><code>Python · AI</code></td>
+      <td><a href="https://github.com/RomaFka28/travel_telegram_bot_ai"><b>travel_telegram_bot_ai</b></a></td>
+      <td align="center"><code>Python&nbsp;·&nbsp;AI</code></td>
       <td>AI-powered Telegram travel assistant bot</td>
     </tr>
   </tbody>
