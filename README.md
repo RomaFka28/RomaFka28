@@ -1,22 +1,16 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,50:161b22,100:1f2937&height=140&section=header&text=RomaFka28&fontSize=42&fontColor=e6edf3&fontAlignY=42&desc=Local-first%20software%2C%20AI%20agents%20%26%20occasional%20arguments%20with%20rustc&descAlignY=70&descSize=15&animation=fadeIn" width="100%" alt="RomaFka28" />
+  <img src="./assets/header.svg" width="100%" alt="RomaFka28" />
 </p>
 
 <!-- Subtle Typing Line -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3500&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&lines=Writing+Rust+so+the+compiler+yells+at+me+before+users+do;Building+local-first+tools+that+don't+need+a+cloud+subscription;Teaching+AI+agents+to+remember+what+they+broke+yesterday" alt="Typing tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=560&lines=Writing+Rust+so+the+compiler+yells+at+me+first;Building+local-first+tools+without+cloud+bloat;Teaching+AI+agents+not+to+break+things+twice" alt="Typing tagline" />
 </p>
 
 <!-- Minimal Badges -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RomaFka28&label=Views&color=1f6feb&style=flat-square" alt="Profile Views" />
-  <a href="https://github.com/RomaFka28?tab=followers">
-    <img src="https://img.shields.io/github/followers/RomaFka28?label=Followers&style=flat-square&color=30363d&labelColor=161b22" alt="Followers" />
-  </a>
-  <a href="https://github.com/RomaFka28?tab=repositories">
-    <img src="https://img.shields.io/github/stars/RomaFka28?affiliations=OWNER&label=Stars&style=flat-square&color=30363d&labelColor=161b22" alt="Total Stars" />
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=RomaFka28&label=Views&color=1f6feb&style=flat-square" alt="Profile Views" />&nbsp;<a href="https://github.com/RomaFka28?tab=followers"><img src="https://img.shields.io/github/followers/RomaFka28?label=Followers&style=flat-square&color=30363d&labelColor=161b22" alt="Followers" /></a>&nbsp;<a href="https://github.com/RomaFka28?tab=repositories"><img src="https://img.shields.io/github/stars/RomaFka28?affiliations=OWNER&label=Stars&style=flat-square&color=30363d&labelColor=161b22" alt="Total Stars" /></a>
 </p>
 
 ---
